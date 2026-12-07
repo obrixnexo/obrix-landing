@@ -169,7 +169,7 @@ p { text-wrap: pretty; }
 .nav.is-scrolled .nav__in { box-shadow: var(--shadow-md); }
 .nav.on-navy .nav__in { background: rgba(10,31,56,.72); border-color: rgba(255,255,255,.12); color: var(--white); }
 .brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 780; font-stretch: var(--wide); font-size: 1.125rem; letter-spacing: -0.02em; }
-.brand img { width: 34px; height: 34px; }
+.brand img { width: auto; height: 40px; display: block; }
 .brand__tag { font-stretch: 100%; font-weight: 500; font-size: 0.8125rem; letter-spacing: 0; color: var(--steel); padding: 4px 10px; border-radius: var(--pill); background: var(--surface); }
 .on-navy .brand__tag { color: var(--on-navy-muted); background: rgba(255,255,255,.08); }
 .nav__links { display: flex; gap: 2px; margin-left: auto; }
